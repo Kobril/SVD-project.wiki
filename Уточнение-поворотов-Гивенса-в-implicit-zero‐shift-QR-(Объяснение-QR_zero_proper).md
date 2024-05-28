@@ -3,7 +3,10 @@
 По сути реализовано также, как в [LAWN #3, раздел 3](https://www.netlib.org/lapack/lawnspdf/lawn03.pdf). Стоит отметить, что данный алгоритм возвращает сингулярные числа с точностью до знака. В реализации кода можно поменять значения сингулярных чисел на положительные, перебрасывая знак на соответствующий вектор матрицы U:
 
 $$
-U*\Sigma*V^T =
+U*\Sigma*V^T = 
+$$
+
+$$
 \begin{bmatrix}
 u_1 \vert & \dots\vert & u_i & \dots\vert & u_n \\
 \end{bmatrix}
@@ -16,7 +19,10 @@ u_1 \vert & \dots\vert & u_i & \dots\vert & u_n \\
 \end{bmatrix}
 \begin{bmatrix}
 v_1 \vert & \dots\vert & v_i & \dots\vert & v_n \\
-\end{bmatrix}^T = \newline
+\end{bmatrix}^T = 
+$$
+
+$$
 \begin{bmatrix}
 u_1 \vert & \dots\vert & -u_i & \dots\vert & u_n \\
 \end{bmatrix}
